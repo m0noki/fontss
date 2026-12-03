@@ -1,2 +1,1 @@
-# fontss
-Monokii's most used fonts for logos, titles and personal use!
+reminder: these are not mine! credits to all authors~
